@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-Source Writer"
+  short_description: "Build source-grounded personalized writing blueprints"
+  default_prompt: "Use $cross-source-writer to build a source-grounded writing blueprint before drafting."
